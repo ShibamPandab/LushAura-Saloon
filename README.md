@@ -73,3 +73,13 @@ The app will be available at `http://localhost:5173` by default.
 ## Keywords
 
 `Salon Website` · `Spa UI Design` · `Beauty Business Website` · `Premium Salon Template` · `Modern Salon & Spa Experience`
+
+---
+
+## ⚠️ License Notice
+
+**Source code provided for portfolio demonstration purposes only.**
+
+This repository is intended to showcase development, design, and engineering work.
+
+Commercial reuse, redistribution, resale, cloning, or reproduction of this project without explicit written permission is prohibited.
